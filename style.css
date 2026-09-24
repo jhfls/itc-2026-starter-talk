@@ -1,0 +1,13 @@
+.slidev-page {
+  z-index: 1;
+}
+.slidev-page:before {
+  position: absolute;
+  z-index: -1;
+  content: url("/bg.png");
+  opacity: 0.6;
+}
+
+.keyword {
+  color: #FF6A00;
+}
