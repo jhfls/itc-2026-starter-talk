@@ -1,4 +1,5 @@
 "$schema" = "https://www.unpkg.com/wrangler@4/config-schema.json"
+name = "itc-2026-starter-talk"
 compatibility_date = "2026-10-01"
 
 [assets]
