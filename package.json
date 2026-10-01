@@ -2,15 +2,13 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "build": "slidev build",
+    "build": "slidev build && rm dist/_redirects",
     "dev": "slidev",
     "export": "slidev export"
   },
   "dependencies": {
+    "@jhfls/slidev-theme-itc": "^0.2.0",
     "@slidev/cli": "^53.0.0",
-    "@slidev/theme-apple-basic": "^0.25.1",
-    "@slidev/theme-default": "latest",
-    "@slidev/theme-seriph": "^0.25.0",
     "@vueuse/core": "^15.0.0",
     "vue": "^3.5.33"
   }

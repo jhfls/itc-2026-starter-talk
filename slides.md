@@ -1,7 +1,6 @@
 ---
-theme: default
+theme: '@jhfls/slidev-theme-itc'
 title: ITC 2026 Starter Talk
-colorSchema: dark
 transition: fade
 layout: intro
 ---
